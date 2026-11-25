@@ -6,6 +6,8 @@ from Service.image_to_video.image_video_service import router as image_video_rou
 from Service.music.music_service import router as music_router
 from Service.text_to_video.video_service import router as text_video_router
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 tags_metadata = [
